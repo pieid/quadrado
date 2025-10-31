@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- O quadrado é o primeiro item, centralizado em cima -->
+    <div id="quadrado">
+
+    </div>
+
+    <!-- Container dos botões, centralizado e abaixo do quadrado -->
+    <div id="botoes-container">
+        <button id="cor" onclick="mudarCor()">mudar cor</button>
+        <button id="forma" onclick="mudarForma()">mudar forma</button>
+        <button id="diminuir" onclick="diminuir()">diminuir quadrado</button>
+        <button id="aumentar" onclick="aumentar()">aumentar quadrado</button>
+        <button id="girar" onclick="girar()">girar quadrado 60 graus</button>
+        <!-- A função de explosão será ligada via JavaScript no script.js -->
+        <button id="surpresa">faz uma surpresa</button>
+        <button id="voltar" onclick="voltar()">desfazer alteracoes</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
